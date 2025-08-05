@@ -1,0 +1,22 @@
+SchoolwithCMS :- CMS folder adjusted into SMS
+
+1> Make sure to make two separate db
+	first - vogue --> Import respective database
+	second - school --> Import respective databse
+2> Extract this file in htdocs in case of xampp
+3> Test with url : localhost/folder_name/
+
+CMS Dashboard Credential:- 
+	I'd - admin
+	Password - admin
+
+SMS Dashboard Credential : - 
+	I'd  - admin@amdin.com
+	Password - 1234
+	I'd - teacher@teacher.com
+	Password - 1234
+	I'd - parent@parent.com
+	Password - 1234
+	I'd  - student@student.com
+	Password - 1234
+	
